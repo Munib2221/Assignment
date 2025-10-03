@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Muneeb's Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-animated"></div>
+    <nav class="navbar">
+        <div class="nav-logo">Muneeb</div>
+        <ul>
+            <li><a href="#about" class="nav-link active">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="container glass-card animate-fade-in" id="about">
+        <!-- Profile image: make sure muneeb.jpg is in the same folder as this HTML file -->
+        <img class="profile-img animate-pop-in" src="1.jpg" alt="Profile Image">
+        <h1 class="animate-slide-up">Muneeb Butt</h1>
+        <div class="subtitle animate-slide-up">
+            Student at Riphah International University<br>
+            BS Computer Science
+        </div>
+        <!-- Resume download button: make sure resume.pdf is in the same folder as this HTML file -->
+        <a href="CV(1).pdf" class="resume-btn animate-pop-in" download>
+            <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+        <div class="skills" id="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>C++</span>
+            <span>Java</span>
+            <span>Python</span>
+        </div>
+        <div class="links">
+            <a href="https://github.com/Munib2221" target="_blank"><i class="fab fa-github"></i>GitHub</a>
+            <a href="https://www.linkedin.com/in/munib-butt-4448b3330/" target="_blank"><i class="fab fa-linkedin"></i>LinkedIn</a>
+        </div>
+    </div>
+    <div class="container glass-card animate-fade-in" id="contact" style="margin-top:32px;">
+        <h2>Contact</h2>
+        <div class="contact-info">
+            <span><i class="fa-solid fa-envelope"></i></span>
+            <a href="mailto:bmunib214@gmail.com">bmunib214@gmail.com</a>
+        </div>
+    </div>
+    <div class="projects-section glass-card animate-fade-in" id="projects">
+        <h2>Projects</h2>
+        <div id="projects-list">
+            <!-- Projects will be loaded here by JS -->
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
+        
+</style>
+</head>
+<body>
+    <div class="container">
+
+        
